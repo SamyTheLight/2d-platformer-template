@@ -8,5 +8,8 @@
 [node name="platform" parent="." unique_id=1360887928 instance=ExtResource("1_0wfyh")]
 position = Vector2(55, 465)
 
+[node name="platform2" parent="." unique_id=1635639698 instance=ExtResource("1_0wfyh")]
+position = Vector2(513, 376)
+
 [node name="player" parent="." unique_id=173645227 instance=ExtResource("2_sugp2")]
 position = Vector2(191, 356)
